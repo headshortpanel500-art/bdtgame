@@ -1,0 +1,1 @@
+import{_ as e,H as n,I as a}from"./index-BUuO3GrO.js";const c={};function s(t,o){return n(),a("div")}const i=e(c,[["render",s],["__file","/home/jenkins/agent/workspace/AR007-Pages-bengal-hgzy/h5/src/views/main/PointDetail/index.vue"]]);export{i as default};

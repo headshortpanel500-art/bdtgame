@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node scripts/build-vercel.js",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{data/**,server/fixtures/**,fixtures/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api" },
+    { "source": "/ar-wallet/:path*", "destination": "/api" },
+    { "source": "/web/config", "destination": "/api" },
+    { "source": "/MotoRace/:path*", "destination": "/api" },
+    { "source": "/:lottery/:game.json", "destination": "/api" },
+    { "source": "/:lottery/:game/GetHistoryIssuePage.json", "destination": "/api" }
+  ]
+}

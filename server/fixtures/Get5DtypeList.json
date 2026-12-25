@@ -1,0 +1,49 @@
+{
+ "data": [
+  {
+   "typeID": 5,
+   "typeName": "5D 1 Minute",
+   "intervalM": 1,
+   "scope": "1|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 95,
+   "saasGameId": 10201,
+   "gameCode": "D5_1M"
+  },
+  {
+   "typeID": 6,
+   "typeName": "5D 3 Minute",
+   "intervalM": 3,
+   "scope": "1|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 94,
+   "saasGameId": 10202,
+   "gameCode": "D5_3M"
+  },
+  {
+   "typeID": 7,
+   "typeName": "5D 5 Minute",
+   "intervalM": 5,
+   "scope": "1|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 93,
+   "saasGameId": 10203,
+   "gameCode": "D5_5M"
+  },
+  {
+   "typeID": 8,
+   "typeName": "5D 10 Minute",
+   "intervalM": 10,
+   "scope": "1|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 92,
+   "saasGameId": 10204,
+   "gameCode": "D5_10M"
+  }
+ ],
+ "code": 0,
+ "msg": "Succeed",
+ "msgCode": 0,
+ "traceId": "",
+ "serviceNowTime": "2026-12-25 14:52:22"
+}

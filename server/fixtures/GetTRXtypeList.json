@@ -1,0 +1,19 @@
+{
+ "data": [
+  {
+   "typeID": 13,
+   "typeName": "Trx Win 1 Minute",
+   "intervalM": 1,
+   "scope": "1|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 87,
+   "saasGameId": 10301,
+   "gameCode": "TrxWinGo_1M"
+  }
+ ],
+ "code": 0,
+ "msg": "Succeed",
+ "msgCode": 0,
+ "traceId": "",
+ "serviceNowTime": "2026-12-25 14:52:32"
+}

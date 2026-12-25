@@ -1,0 +1,55 @@
+{
+ "list": [
+  {
+   "bannerTitle": "💰Recharge and Get Daily Check-in Bonus💰",
+   "bannerID": 1,
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_202506091535438yh1.png",
+   "jumpType": 2,
+   "contents": "https://hgnice.cc/#/activity/DailyTasks",
+   "accessAuthType": 0
+  },
+  {
+   "bannerTitle": "⭐️Member Activities Winning Streak⭐️",
+   "bannerID": 36,
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_20230602171031a2i1.png",
+   "jumpType": 1,
+   "contents": "",
+   "accessAuthType": 0
+  },
+  {
+   "bannerTitle": "🔴 Youtube Creative Video 🔴",
+   "bannerID": 37,
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_20250610032827plb9.png",
+   "jumpType": 1,
+   "contents": "",
+   "accessAuthType": 0
+  },
+  {
+   "bannerTitle": "Lucky \"10\" Days Of Interest",
+   "bannerID": 35,
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_2023060215170587q7.png",
+   "jumpType": 1,
+   "contents": "",
+   "accessAuthType": 0
+  },
+  {
+   "bannerTitle": "❗️ Mysterious Gift ❗️",
+   "bannerID": 38,
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_20230602200808kfuq.png",
+   "jumpType": 1,
+   "contents": "",
+   "accessAuthType": 0
+  },
+  {
+   "bannerTitle": "⭐️Aviator High Betting Award⭐️",
+   "bannerID": 40,
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_2023061718193883yp.jpg",
+   "jumpType": 1,
+   "contents": "",
+   "accessAuthType": 0
+  }
+ ],
+ "pageNo": 1,
+ "totalPage": 1,
+ "totalCount": 6
+}

@@ -1,0 +1,59 @@
+{
+ "data": [
+  {
+   "url": "",
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_20250609152954s53v.png",
+   "categoryType": 0,
+   "jumpLinkType": 0,
+   "vendorCode": "",
+   "gameCode": "",
+   "gameNameEn": "",
+   "accessAuthType": 0
+  },
+  {
+   "url": "",
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_20250609153013g5lw.png",
+   "categoryType": 0,
+   "jumpLinkType": 0,
+   "vendorCode": "",
+   "gameCode": "",
+   "gameNameEn": "",
+   "accessAuthType": 0
+  },
+  {
+   "url": "https://hgnice.cc/#/activity/DailySignIn",
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_20250609153106f3b3.png",
+   "categoryType": 0,
+   "jumpLinkType": 0,
+   "vendorCode": "",
+   "gameCode": "",
+   "gameNameEn": "",
+   "accessAuthType": 0
+  },
+  {
+   "url": "",
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_2025060915312154ry.png",
+   "categoryType": 0,
+   "jumpLinkType": 0,
+   "vendorCode": "",
+   "gameCode": "",
+   "gameNameEn": "",
+   "accessAuthType": 0
+  },
+  {
+   "url": "",
+   "bannerUrl": "https://ossimg.hgniceagent.com/bdtgame/banner/Banner_202306171819486mih.jpg",
+   "categoryType": 0,
+   "jumpLinkType": 0,
+   "vendorCode": "",
+   "gameCode": "",
+   "gameNameEn": "",
+   "accessAuthType": 0
+  }
+ ],
+ "code": 0,
+ "msg": "Succeed",
+ "msgCode": 0,
+ "traceId": "",
+ "serviceNowTime": "2026-12-25 14:48:10"
+}

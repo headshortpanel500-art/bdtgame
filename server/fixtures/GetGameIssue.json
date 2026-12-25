@@ -1,0 +1,14 @@
+{
+ "data": {
+  "issueNumber": "20261225100010533",
+  "startTime": "2026-12-25 14:52:00",
+  "endTime": "2026-12-25 14:53:00",
+  "serviceTime": "2026-12-25 14:52:22",
+  "intervalM": 1
+ },
+ "code": 0,
+ "msg": "Succeed",
+ "msgCode": 0,
+ "traceId": "",
+ "serviceNowTime": "2026-12-25 14:52:22"
+}

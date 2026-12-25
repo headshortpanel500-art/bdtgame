@@ -1,0 +1,49 @@
+{
+ "data": [
+  {
+   "typeID": 9,
+   "typeName": "K3 1 Minute",
+   "intervalM": 1,
+   "scope": "5|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 91,
+   "saasGameId": 10101,
+   "gameCode": "K3_1M"
+  },
+  {
+   "typeID": 10,
+   "typeName": "K3 3 Minute",
+   "intervalM": 3,
+   "scope": "5|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 90,
+   "saasGameId": 10102,
+   "gameCode": "K3_3M"
+  },
+  {
+   "typeID": 11,
+   "typeName": "K3 5 Minute",
+   "intervalM": 5,
+   "scope": "5|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 89,
+   "saasGameId": 10103,
+   "gameCode": "K3_5M"
+  },
+  {
+   "typeID": 12,
+   "typeName": "K3 10  Minute",
+   "intervalM": 10,
+   "scope": "5|10|100|1000",
+   "betMultiple": "1|5|10|20|50|100",
+   "sort": 88,
+   "saasGameId": 10104,
+   "gameCode": "K3_10M"
+  }
+ ],
+ "code": 0,
+ "msg": "Succeed",
+ "msgCode": 0,
+ "traceId": "",
+ "serviceNowTime": "2026-12-25 14:52:32"
+}
