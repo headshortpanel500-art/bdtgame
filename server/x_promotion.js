@@ -28,6 +28,21 @@ module.exports = function register(H, ctx) {
       createdAt: ctx.nowStr(), lastLoginTime: ctx.nowStr(), userLoginDate: ctx.today(),
     };
     await DB.insert('users', user);
+    // Mirror new mobile registrations into the admin panel's MongoDB user directory.
+    try {
+      const adminBase = process.env.ADMIN_API_URL || 'http://127.0.0.1:4000';
+      const resp = await fetch(adminBase.replace(/\/$/, '') + '/api/auth/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ phone: '0' + phone.replace(/^0/, ''), password: pwd, name: user.nickName }),
+        signal: AbortSignal.timeout(3000),
+      });
+      if (!resp.ok && resp.status !== 409) {
+        console.error('[admin-sync] register mirror failed', resp.status, (await resp.text()).slice(0, 120));
+      }
+    } catch (e) {
+      console.error('[admin-sync] register mirror failed:', String(e.message || e));
+    }
     const authMod = require('./auth');
     const tokens = await authMod.issueTokens(user);
     return {
