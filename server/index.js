@@ -414,7 +414,7 @@ arWallet.install(app);
 app.get('/web/config', (req, res) => {
   res.type('application/javascript').send('window._domain={"checkApiDomain":false,"checkApk":false,"VITE_SAAS_API_URL":"","VITE_SAAS_JSON_URL":"","VITE_API_URL":"","pwaDomain":""};');
 });
-app.use(express.static(SITE, { index: false, setHeaders: (res, file) => { if (file.endsWith('.js')) res.type('application/javascript'); } }));
+app.use(express.static(SITE, { index: false, setHeaders: (res, file) => { if (file.endsWith('.js')) res.type('application/javascript'); if (/\.(html|js|css)$/.test(file)) res.setHeader('Cache-Control', 'no-cache'); } }));
 app.use((req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.sendFile(path.join(SITE, 'index.html'));
