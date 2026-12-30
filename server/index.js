@@ -88,7 +88,7 @@ H.GetAllGameList = async () => getFixtureDoc('GetAllGameList', {});
 H.GetSiteMessageList = async (c) => getFixtureDoc('GetSiteMessageList', { list: [], pageNo: 1, totalPage: 1, totalCount: 0 });
 H.GetSitePopMsgList = async () => [];
 H.GetLotteryCategoryList = async () => getFixtureDoc('GetLotteryCategoryList', []);
-H.RegisterState = async () => getFixtureDoc('RegisterState', {});
+H.RegisterState = async () => { const v = await getFixtureDoc('RegisterState', {}); return { ...v, isOpenRegisterCaptcha: '0', isOpenCaptcha: '0' }; };
 H.GetLoadedSetting = async () => getFixtureDoc('GetLoadedSetting', {});
 H.GetActivityList = async () => getFixtureDoc('GetActivityList', { list: [], pageNo: 1, totalPage: 1, totalCount: 0 });
 H.GetGameUrl = async (c) => {

@@ -7,9 +7,9 @@ module.exports = function register(H, ctx) {
   // ============ Registration ============
   H.Register = async (c) => {
     const b = c.body || {};
-    const phone = String(b.phone || b.mobile || b.number || '').replace(/^\+?880/, '');
+    const phone = String(b.phone || b.mobile || b.number || b.username || '').replace(/^\+?880/, '');
     const pwd = String(b.pwd || b.password || '');
-    if (!/^1\d{10}$/.test(phone)) throw apiErr('Invalid mobile number', 1, 1101);
+    if (!/^1\d{9,11}$/.test(phone)) throw apiErr('Invalid mobile number', 1, 1101);
     if (pwd.length < 6) throw apiErr('Password must be at least 6 characters', 1, 1102);
     const username = '880' + phone;
     if (await DB.findOne('users', { username })) throw apiErr('Account already exists', 1, 1103);

@@ -10,7 +10,7 @@
  "isOpenAddWithdrawSMS": "0",
  "isOpenAddWithdrawEmail": "0",
  "isOpenCaptcha": "0",
- "isOpenRegisterCaptcha": "1",
+ "isOpenRegisterCaptcha": "0",
  "isOpenGoogleVerifySms": "0",
  "isOpenGoogleVerifyEmail": "0",
  "addBankCardOpenEmail": "0",
